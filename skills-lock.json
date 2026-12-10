@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "needle-engine": {
+      "commit": "e21a15381e929897645a2ad4496c7daa8ff278cf",
+      "computedHash": "122f496d27117a6c9a2c6e0e3932f4fe7f780328bce06534a0cb6ff87c533d3f",
+      "installMode": "copy",
+      "skillPath": "providers/claude/plugin/skills/needle-engine/SKILL.md",
+      "source": "needle-tools/ai",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

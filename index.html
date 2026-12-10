@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Writopedia</title>
+    <link rel="icon" type="image/svg+xml" href="/icons/asterisk.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..900;1,9..40,100..900&family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Fixed 3D WebGL Background -->
+    <div id="webgl-wrap" aria-hidden="true">
+      <canvas id="webgl-canvas"></canvas>
+    </div>
+
+    <!-- Fixed Desktop & Mobile Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#hero" class="brand-wordmark" data-scroll-to="#hero">Writopedia</a>
+
+        <nav class="nav-pill" aria-label="Primary Navigation">
+          <a href="#services" data-scroll-to="#services">Services</a>
+          <a href="#case-studies" data-scroll-to="#case-studies">Work</a>
+          <a href="#about" data-scroll-to="#about">About</a>
+          <a href="#contact" data-scroll-to="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="btn-cta btn-cta--header" data-scroll-to="#contact">
+          <span>Get Started</span>
+          <img src="/icons/arrow-circle-right.svg" alt="" width="20" height="20" />
+        </a>
+
+        <button
+          class="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Drawer -->
+      <div class="mobile-drawer" hidden>
+        <a href="#services" data-scroll-to="#services">Services</a>
+        <a href="#case-studies" data-scroll-to="#case-studies">Work</a>
+        <a href="#about" data-scroll-to="#about">About</a>
+        <a href="#contact" data-scroll-to="#contact">Contact</a>
+        <a href="#contact" class="btn-cta btn-cta--white" data-scroll-to="#contact">
+          <span>Get Started</span>
+          <img src="/icons/arrow-circle-right.svg" alt="" width="20" height="20" />
+        </a>
+      </div>
+    </header>
+
+    <main id="smooth-content">
+      <!-- 1. HERO (0 - 900px) -->
+      <section id="hero" class="hero-section">
+        <div class="hero-inner">
+          <div class="hero-top">
+            <h1 class="hero-title">
+              Full-Service Creative.<br />Accelerated by AI.
+            </h1>
+            <div class="hero-actions">
+              <a href="#contact" class="btn-cta btn-cta--white" data-scroll-to="#contact">
+                <span>Get Started</span>
+                <img src="/icons/arrow-circle-right.svg" alt="" width="20" height="20" />
+              </a>
+              <a href="#about" class="btn-glass" data-scroll-to="#about">
+                <span>Learn More</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-bottom">
+            <p class="scroll-hint">Scroll down</p>
+            <p class="hero-lead">
+              Writopedia is a next-generation creative, branding, video, and digital
+              solutions agency powered by proprietary AI workflows—delivering campaign
+              scale without sacrificing craft.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. OUR AGENCY (900 - 1800px) -->
+      <section id="about" class="agency-section">
+        <div class="container">
+          <p class="eyebrow">OUR AGENCY</p>
+          <h1 class="agency-headline">
+            From brand DNA and commercial filmmaking to enterprise web engineering and
+            bespoke AI automation—every discipline operates under one roof.
+          </h1>
+        </div>
+      </section>
+
+      <!-- 3. CLIENTS (1800 - 2700px) -->
+      <section id="clients" class="clients-section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">CLIENTS</p>
+            <h1 class="section-title">Trusted by industry leaders.</h1>
+          </div>
+          <div class="clients-grid">
+            <div class="client-card"><img src="/logos/everyuth.png" alt="Everyuth" /></div>
+            <div class="client-card"><img src="/logos/titan.png" alt="Titan" /></div>
+            <div class="client-card"><img src="/logos/troth.png" alt="Troth Insurance" /></div>
+            <div class="client-card"><img src="/logos/beardo.png" alt="Beardo" /></div>
+            <div class="client-card"><img src="/logos/sugarfree.svg" alt="Sugar Free" /></div>
+            <div class="client-card"><img src="/logos/zydus-wellness.png" alt="Zydus Wellness" /></div>
+            <div class="client-card"><img src="/logos/social-circle.png" alt="Social Circle" /></div>
+            <div class="client-card"><img src="/logos/claim-salahkar.png" alt="Claim Salahkar" /></div>
+            <div class="client-card"><img src="/logos/klarify-life.png" alt="KlarifyLife" /></div>
+            <div class="client-card"><img src="/logos/varmin.png" alt="Varmin" /></div>
+            <div class="client-card"><img src="/logos/medanta.svg" alt="Medanta" /></div>
+            <div class="client-card"><img src="/logos/roche.svg" alt="Roche" /></div>
+            <div class="client-card"><img src="/logos/shopclues.png" alt="ShopClues.com" /></div>
+            <div class="client-card"><img src="/logos/1mg.svg" alt="1MG" /></div>
+            <div class="client-card"><img src="/logos/dibber.png" alt="Dibber" /></div>
+            <div class="client-card"><img src="/logos/doordash.svg" alt="DoorDash" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D Transition Window 1 (450px) -->
+      <div class="scene-spacer" aria-hidden="true"></div>
+
+      <!-- 4. SERVICES (solid black band start) -->
+      <section id="services" class="dark-band services-section">
+        <div class="container">
+          <p class="eyebrow">SERVICES</p>
+          <div class="split-header">
+            <div class="split-header__text">
+              <h1 class="section-title">
+                Creative AI solutions built to move your brand forward.
+              </h1>
+              <p class="section-sub">
+                From standout visuals to intelligent automation, we help businesses in
+                Ahmedabad, Gujarat create better content, simplify work and grow.
+              </p>
+            </div>
+            <a href="#contact" class="btn-cta btn-cta--white" data-scroll-to="#contact">
+              <span>Get Started</span>
+              <img src="/icons/arrow-circle-right.svg" alt="" width="20" height="20" />
+            </a>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card service-card--dark">
+              <div class="service-card__top">
+                <img class="service-icon" src="/icons/asterisk.svg" alt="" width="32" height="32" />
+                <span class="service-num">01</span>
+              </div>
+              <div class="service-card__body">
+                <h3>AI Visuals</h3>
+                <p>
+                  Create standout ads, brand films and social content with AI-powered
+                  production, shaped around your story, audience and visual identity.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card service-card--light">
+              <div class="service-card__top">
+                <img class="service-icon" src="/icons/channel.svg" alt="" width="32" height="32" />
+                <span class="service-num">02</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Product Renders</h3>
+                <p>
+                  Showcase every detail with photorealistic product imagery for
+                  campaigns, catalogues and digital storefronts, without a full-scale
+                  shoot.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card service-card--dark">
+              <div class="service-card__top">
+                <img
+                  class="service-icon service-icon--invert"
+                  src="/icons/border-vertical.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+                <span class="service-num">03</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Product Animation</h3>
+                <p>
+                  Turn static products into compelling motion with cinematic animation
+                  that highlights key features, tells a story and captures attention.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card service-card--light">
+              <div class="service-card__top">
+                <img
+                  class="service-icon service-icon--invert"
+                  src="/icons/asterisk.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+                <span class="service-num">04</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Social Media Management</h3>
+                <p>
+                  Build a consistent brand presence with thoughtful planning, engaging
+                  social posts and platform-ready creative that keeps audiences
+                  connected.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card service-card--dark">
+              <div class="service-card__top">
+                <img
+                  class="service-icon service-icon--invert"
+                  src="/icons/channel.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+                <span class="service-num">05</span>
+              </div>
+              <div class="service-card__body">
+                <h3>AI Automation</h3>
+                <p>
+                  Simplify everyday work with intelligent workflows that reduce
+                  repetitive tasks, connect your tools and give your team more time.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card service-card--light">
+              <div class="service-card__top">
+                <img
+                  class="service-icon"
+                  src="/icons/border-vertical.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+                <span class="service-num">06</span>
+              </div>
+              <div class="service-card__body">
+                <h3>AI Strategy &amp; Solutions</h3>
+                <p>
+                  Find where AI can make a difference, then turn those opportunities into
+                  practical tools and solutions built around your business.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. CASE STUDIES -->
+      <section id="case-studies" class="dark-band cases-section">
+        <div class="container">
+          <p class="eyebrow">OUR WORK</p>
+          <div class="split-header">
+            <div class="split-header__text">
+              <h1 class="section-title">Case Studies.</h1>
+              <p class="section-sub">
+                Crafting engaging narratives and high-ranking SEO campaigns that elevate
+                brand presence and deliver measurable results.
+              </p>
+            </div>
+            <a href="#contact" class="btn-cta btn-cta--white" data-scroll-to="#contact">
+              <span>Get Started</span>
+              <img src="/icons/arrow-circle-right.svg" alt="" width="20" height="20" />
+            </a>
+          </div>
+
+          <div class="cases-grid">
+            <article class="case-item">
+              <div class="case-thumb case-thumb--plain"></div>
+              <div class="case-meta">
+                <p class="case-label">NIKE</p>
+                <p class="case-desc">
+                  Success, in all its forms, gives rise to more success. If we forget
+                  about getting our share, and focus on doing our part, we can all
+                  prosper.
+                </p>
+              </div>
+            </article>
+
+            <article class="case-item">
+              <div class="case-thumb">
+                <img class="case-bg" src="/images/case-amg.png" alt="AMG Case Study" />
+                <div class="case-frost"></div>
+                <div class="case-pills">
+                  <span class="case-pill"></span>
+                  <span class="case-pill case-pill--offset"></span>
+                </div>
+              </div>
+              <div class="case-meta">
+                <p class="case-label">AMG</p>
+                <p class="case-desc">
+                  Success, in all its forms, gives rise to more success. If we forget
+                  about getting our share, and focus on doing our part, we can all
+                  prosper.
+                </p>
+              </div>
+            </article>
+
+            <article class="case-item">
+              <div class="case-thumb">
+                <img class="case-bg" src="/images/case-walmart.png" alt="Walmart Case Study" />
+                <div class="case-frost"></div>
+                <div class="case-pills">
+                  <span class="case-pill"></span>
+                  <span class="case-pill case-pill--offset"></span>
+                </div>
+              </div>
+              <div class="case-meta">
+                <p class="case-label">WALMART</p>
+                <p class="case-desc">
+                  Success, in all its forms, gives rise to more success. If we forget
+                  about getting our share, and focus on doing our part, we can all
+                  prosper.
+                </p>
+              </div>
+            </article>
+
+            <article class="case-item">
+              <div class="case-thumb">
+                <img class="case-bg" src="/images/case-google.png" alt="Google Case Study" />
+                <div class="case-vertical-pill">
+                  <img src="/icons/asterisk.svg" alt="" width="24" height="24" />
+                </div>
+              </div>
+              <div class="case-meta">
+                <p class="case-label">GOOGLE</p>
+                <p class="case-desc">
+                  Success, in all its forms, gives rise to more success. If we forget
+                  about getting our share, and focus on doing our part, we can all
+                  prosper.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. OUR APPROACH -->
+      <section id="approach" class="dark-band approach-section">
+        <div class="container">
+          <p class="eyebrow">OUR APPROACH</p>
+          <div class="approach-head">
+            <h1 class="section-title">Where your brand meets visibility.</h1>
+            <p class="section-sub">
+              Create impactful content and robust digital strategies in Ahmedabad,
+              Gujarat, driving engagement and growth.
+            </p>
+          </div>
+
+          <div class="approach-bento">
+            <div class="approach-row-top">
+              <article class="approach-card approach-card--wide approach-card--image">
+                <img src="/images/approach-research.png" alt="" class="approach-bg" />
+                <h2>Research-based</h2>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement.
+                </p>
+              </article>
+
+              <article class="approach-card approach-card--light">
+                <h2>SEO-Optimized</h2>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement.
+                </p>
+              </article>
+            </div>
+
+            <div class="approach-row-bottom">
+              <article class="approach-card approach-card--light approach-card--map">
+                <img src="/images/approach-map.png" alt="" class="approach-map-bg" />
+                <h2>Engaging</h2>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement.
+                </p>
+              </article>
+
+              <article class="approach-card approach-card--terracotta">
+                <h2>Strategic</h2>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement.
+                </p>
+              </article>
+
+              <article class="approach-card approach-card--image">
+                <img src="/images/approach-creative.png" alt="" class="approach-bg" />
+                <h2>Creative</h2>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D Transition Window 2 (450px) -> opens onto Secondary Model Wave -->
+      <div class="scene-spacer" aria-hidden="true"></div>
+
+      <!-- 7. OUR PROCESS (over 3D crimson wave) -->
+      <section id="process" class="process-section">
+        <div class="container process-layout">
+          <div class="process-sticky">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h1 class="section-title">Our Process.</h1>
+          </div>
+
+          <div class="process-cards">
+            <article class="process-card process-card--glass">
+              <img class="process-icon" src="/icons/asterisk.svg" alt="" width="24" height="24" />
+              <div class="process-card__row">
+                <h3>Kick Off Call</h3>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement and growth.
+                </p>
+              </div>
+            </article>
+
+            <article class="process-card process-card--glass">
+              <img class="process-icon" src="/icons/asterisk.svg" alt="" width="24" height="24" />
+              <div class="process-card__row">
+                <h3>Content &amp; SEO Audit</h3>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement and growth.
+                </p>
+              </div>
+            </article>
+
+            <article class="process-card process-card--glass">
+              <img class="process-icon" src="/icons/asterisk.svg" alt="" width="24" height="24" />
+              <div class="process-card__row">
+                <h3>Strategy Execution</h3>
+                <p>
+                  Create impactful content and robust digital strategies in Ahmedabad,
+                  Gujarat, driving engagement and growth.
+                </p>
+              </div>
+            </article>
+
+            <article class="process-card process-card--white">
+              <img
+                class="process-icon"
+                src="/icons/border-vertical.svg"
+                alt=""
+                width="24"
+                height="24"
+              />
+              <div class="process-card__row">
+                <h3>Launch &amp; Optimize</h3>
+                <p>
+                  Success, in all its forms, gives rise to more success. If we forget
+                  about getting our share, and focus on doing our part, we can all
+                  prosper.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. KEY STATS (over 3D crimson wave) -->
+      <section id="stats" class="stats-section">
+        <div class="container stats-layout">
+          <div class="stats-copy">
+            <p class="eyebrow">KEY STATS</p>
+            <h1 class="section-title">We drive real digital results for your project.</h1>
+            <p class="section-sub">
+              We help companies turn digital content into a real marketing advantage.
+            </p>
+            <a href="#contact" class="btn-cta btn-cta--white" data-scroll-to="#contact">
+              <span>Get Started</span>
+              <img src="/icons/arrow-circle-right.svg" alt="" width="20" height="20" />
+            </a>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stats-col">
+              <article class="stat-card">
+                <h1>200 +</h1>
+                <p>Projects Concluded</p>
+              </article>
+              <article class="stat-card">
+                <h1>x 10</h1>
+                <p>Efficiency Increase</p>
+              </article>
+            </div>
+
+            <div class="stats-col stats-col--offset">
+              <article class="stat-card">
+                <h1>3 weeks</h1>
+                <p>Turn around time</p>
+              </article>
+              <article class="stat-card">
+                <h1>+ 100</h1>
+                <p>Happy clients</p>
+              </article>
+            </div>
+
+            <div class="stats-col">
+              <article class="stat-card">
+                <h1>- 30%</h1>
+                <p>Cost Saving</p>
+              </article>
+              <article class="stat-card">
+                <h1>10 years</h1>
+                <p>Experience</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D Transition Window 3 (450px) -->
+      <div class="scene-spacer" aria-hidden="true"></div>
+
+      <!-- 9. TESTIMONIALS (solid black band start) -->
+      <section id="testimonials" class="dark-band testimonials-section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">TESTIMONIALS</p>
+            <h1 class="section-title">Hear it from our clients themselves.</h1>
+          </div>
+
+          <article class="testimonial-featured">
+            <h2>
+              “Working with this agency completely changed how we approach our digital
+              strategy.”
+            </h2>
+            <div class="testimonial-author">
+              <img src="/images/avatar-frank.png" alt="Frank Doe" width="48" height="48" />
+              <div>
+                <h4>Frank Doe</h4>
+                <p>CEO, Walmart</p>
+              </div>
+            </div>
+          </article>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <h4>
+                “Success, in all its forms, gives rise to more success. If we forget
+                about getting our share, and focus on doing our part, we can all
+                prosper.”
+              </h4>
+              <div class="testimonial-author">
+                <img src="/images/avatar-john.png" alt="John Doe" width="48" height="48" />
+                <div>
+                  <h4>John Doe</h4>
+                  <p>CEO, Nike</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <h4>
+                “We saw measurable improvements within the first quarter and continue to
+                benefit from their guidance.”
+              </h4>
+              <div class="testimonial-author">
+                <img src="/images/avatar-celine.png" alt="Celine Doe" width="48" height="48" />
+                <div>
+                  <h4>Celine Doe</h4>
+                  <p>CEO, Prada</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <h4>
+                “Their insights were practical, data-driven, and immediately actionable. ”
+              </h4>
+              <div class="testimonial-author">
+                <img src="/images/avatar-john.png" alt="Mike Doe" width="48" height="48" />
+                <div>
+                  <h4>Mike Doe</h4>
+                  <p>Marketing, John Deere</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. QUESTIONS -->
+      <section id="questions" class="dark-band faq-section">
+        <div class="container">
+          <div class="faq-layout">
+            <div class="faq-intro">
+              <p class="eyebrow">QUESTIONS</p>
+              <h1 class="section-title">
+                Everything you need to know<br />before we start creating.
+              </h1>
+              <p class="section-sub">
+                Clear answers about our AI-powered creative services, how we work,
+                and what to expect when we bring your ideas to life.
+              </p>
+            </div>
+
+            <div class="faq-right">
+              <div class="faq-list" data-faq-list>
+                <article class="faq-item">
+                  <button
+                    id="faq-trigger-1"
+                    class="faq-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-1"
+                  >
+                    <span class="faq-q-wrap">
+                      <span class="faq-num">01.</span>
+                      <span class="faq-question">What creative and AI services do you offer?</span>
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </button>
+                  <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-trigger-1">
+                    <div class="faq-panel__inner">
+                      <p class="faq-answer">
+                        We bring together AI visuals, product renders, product animation,
+                        social media management, AI automation, and AI strategy. Every
+                        solution is shaped around your goals, audience, and brand.
+                      </p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="faq-item">
+                  <button
+                    id="faq-trigger-2"
+                    class="faq-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-2"
+                  >
+                    <span class="faq-q-wrap">
+                      <span class="faq-num">02.</span>
+                      <span class="faq-question">How do you use AI in your creative process?</span>
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </button>
+                  <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-trigger-2">
+                    <div class="faq-panel__inner">
+                      <p class="faq-answer">
+                        We use AI to explore ideas, improve production, and create new
+                        possibilities. Combined with human creativity and thoughtful
+                        direction, every result is designed to feel intentional and
+                        aligned with your brand.
+                      </p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="faq-item">
+                  <button
+                    id="faq-trigger-3"
+                    class="faq-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-3"
+                  >
+                    <span class="faq-q-wrap">
+                      <span class="faq-num">03.</span>
+                      <span class="faq-question">Can you create product visuals and animations for my business?</span>
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </button>
+                  <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-trigger-3">
+                    <div class="faq-panel__inner">
+                      <p class="faq-answer">
+                        Absolutely. From realistic product renders to engaging promotional
+                        animations, we create visual content that showcases your products,
+                        highlights their features, and makes your brand stand out.
+                      </p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="faq-item">
+                  <button
+                    id="faq-trigger-4"
+                    class="faq-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-4"
+                  >
+                    <span class="faq-q-wrap">
+                      <span class="faq-num">04.</span>
+                      <span class="faq-question">Can you help manage our social media presence?</span>
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </button>
+                  <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-trigger-4">
+                    <div class="faq-panel__inner">
+                      <p class="faq-answer">
+                        Yes. We help brands build a consistent digital presence through
+                        creative content, visual storytelling, and thoughtful social media
+                        planning designed to connect with the right audience.
+                      </p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="faq-item">
+                  <button
+                    id="faq-trigger-5"
+                    class="faq-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-5"
+                  >
+                    <span class="faq-q-wrap">
+                      <span class="faq-num">05.</span>
+                      <span class="faq-question">What kind of business processes can you automate?</span>
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </button>
+                  <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-trigger-5">
+                    <div class="faq-panel__inner">
+                      <p class="faq-answer">
+                        We identify repetitive tasks and opportunities where AI can
+                        simplify your workflow. From connecting everyday tools to creating
+                        custom automation solutions, we focus on saving time and improving
+                        efficiency.
+                      </p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="faq-item">
+                  <button
+                    id="faq-trigger-6"
+                    class="faq-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-6"
+                  >
+                    <span class="faq-q-wrap">
+                      <span class="faq-num">06.</span>
+                      <span class="faq-question">How do we get started, and what does a project cost?</span>
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </button>
+                  <div id="faq-panel-6" class="faq-panel" role="region" aria-labelledby="faq-trigger-6">
+                    <div class="faq-panel__inner">
+                      <p class="faq-answer">
+                        Every project begins with a conversation about your goals,
+                        requirements, and budget. We then suggest the right approach,
+                        define the scope, and share a clear proposal before getting
+                        started.
+                      </p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="faq-footer">
+                <span class="faq-footer__label">Still have a question about your project? —</span>
+                <a href="#contact" class="faq-footer__link" data-scroll-to="#contact">
+                  <span>Let's Talk</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D Transition Window 4 (450px) -> opens onto Third Model Twister Vortex -->
+      <div class="scene-spacer" aria-hidden="true"></div>
+
+      <!-- 11. BOTTOM CTA (over 3D vortex) -->
+      <section id="cta" class="cta-section">
+        <div class="cta-inner">
+          <h1 class="cta-title">Ready to scale your brand?</h1>
+          <a href="#contact" class="btn-cta btn-cta--white" data-scroll-to="#contact">
+            <span>Get Started</span>
+            <img src="/icons/arrow-circle-right.svg" alt="" width="20" height="20" />
+          </a>
+        </div>
+      </section>
+
+      <!-- 12. CONTACT SECTION (over 3D vortex) -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- Left Column (40%): Project Inquiry Form -->
+            <div class="contact-card">
+              <h2 class="contact-card__title">Have a project in mind?</h2>
+
+              <form
+                id="contact-form"
+                class="contact-form"
+                novalidate
+                data-endpoint="https://formsubmit.co/ajax/hello@writopedia.com"
+              >
+                <div class="contact-field">
+                  <label for="contact-name">Your name<span>*</span></label>
+                  <input
+                    id="contact-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    placeholder="Enter your full name"
+                  />
+                  <span class="contact-field__err" data-error-for="name"></span>
+                </div>
+
+                <div class="contact-field">
+                  <label for="contact-brand">Brand name<span>*</span></label>
+                  <input
+                    id="contact-brand"
+                    name="brand"
+                    type="text"
+                    autocomplete="organization"
+                    required
+                    placeholder="Enter your brand or company name"
+                  />
+                  <span class="contact-field__err" data-error-for="brand"></span>
+                </div>
+
+                <div class="contact-field">
+                  <label for="contact-email">E-mail<span>*</span></label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    placeholder="you@company.com"
+                  />
+                  <span class="contact-field__err" data-error-for="email"></span>
+                </div>
+
+                <div class="contact-field">
+                  <label for="contact-phone">Mobile Number<span>*</span></label>
+                  <input
+                    id="contact-phone"
+                    name="phone"
+                    type="tel"
+                    autocomplete="tel"
+                    required
+                    placeholder="+91 98765 43210"
+                  />
+                  <span class="contact-field__err" data-error-for="phone"></span>
+                </div>
+
+                <div class="contact-field">
+                  <label for="contact-details">Project details</label>
+                  <textarea
+                    id="contact-details"
+                    name="details"
+                    rows="3"
+                    placeholder="Tell us about your project, ideas, and requirements."
+                  ></textarea>
+                </div>
+
+                <div class="contact-field">
+                  <label for="contact-budget">Budget Range</label>
+                  <textarea
+                    id="contact-budget"
+                    name="budget"
+                    rows="2"
+                    placeholder="Share your estimated budget or budget expectations."
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn-cta btn-cta--white contact-submit">
+                  <span class="contact-submit__label">Send Message</span>
+                </button>
+
+                <div id="contact-status" class="contact-status" role="status" aria-live="polite" hidden></div>
+
+                <p class="contact-disclaimer">
+                  By submitting, you agree to our
+                  <a href="#terms" class="legal-link" data-legal="terms">Terms</a> and
+                  <a href="#privacy" class="legal-link" data-legal="privacy">Privacy Policy</a>.
+                </p>
+              </form>
+            </div>
+
+            <!-- Right Column (60%): Contact Introduction -->
+            <div class="contact-intro">
+              <h2 class="contact-headline">Let's talk.</h2>
+              <p class="contact-desc">
+                Tell us about your project — whether it's creating AI-powered visuals,
+                bringing products to life through animation, automating your content or
+                building intelligent AI solutions for your business.
+              </p>
+              <div class="contact-divider" aria-hidden="true"></div>
+              <a
+                href="https://cal.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-meet"
+              >
+                <svg class="meet-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#00832D" d="M14.5 11.1L17.9 8.4c.5-.4 1.1 0 1.1.6v6c0 .6-.6 1-1.1.6l-3.4-2.7v-1.8z" />
+                  <path fill="#0066DA" d="M5 17.5h8.5c.8 0 1.5-.7 1.5-1.5V12l-5 5.5H5z" />
+                  <path fill="#E94235" d="M5 6.5L10 12V6.5H5z" />
+                  <path fill="#2684FC" d="M5 6.5v11l5-5.5L5 6.5z" />
+                  <path fill="#00AC47" d="M15 8v8c0 .8-.7 1.5-1.5 1.5H10l5-9.5z" />
+                  <path fill="#FFBA00" d="M13.5 6.5H10L15 12V8c0-.8-.7-1.5-1.5-1.5z" />
+                </svg>
+                <span>Schedule a Strategy Call</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Legal Info Modal for Terms & Privacy Policy -->
+      <div id="legal-modal" class="legal-modal" hidden role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+        <div class="legal-modal__backdrop" data-close-legal></div>
+        <div class="legal-modal__card">
+          <div class="legal-modal__head">
+            <h3 id="legal-modal-title">Terms of Service</h3>
+            <button type="button" class="legal-modal__close" aria-label="Close dialog" data-close-legal>&times;</button>
+          </div>
+          <div id="legal-modal-body" class="legal-modal__body"></div>
+        </div>
+      </div>
+
+      <!-- 12. FROSTED GLASS FOOTER (over 3D vortex) -->
+      <footer id="footer" class="site-footer">
+        <div class="footer-hairline"></div>
+        <div class="footer-inner">
+          <div class="footer-top">
+            <div class="footer-brand-col">
+              <div class="brand-wordmark">Writopedia</div>
+              <h3>
+                Speak to our strategy team today.<br />
+                <a href="mailto:hello@writopedia.com">hello@writopedia.com</a>
+              </h3>
+            </div>
+
+            <div class="footer-links-wrap">
+              <div class="footer-col">
+                <p class="footer-col__head">Discover</p>
+                <a href="#hero" data-scroll-to="#hero">Home</a>
+                <a href="#about" data-scroll-to="#about">About</a>
+                <a href="#services" data-scroll-to="#services">Services</a>
+                <a href="#case-studies" data-scroll-to="#case-studies">Work</a>
+              </div>
+
+              <div class="footer-col">
+                <p class="footer-col__head">Socials</p>
+                <a href="https://x.com" target="_blank" rel="noreferrer">X</a>
+                <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer">Linkedin</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© 2026 Writopedia Inc. All rights reserved.</p>
+            <a href="mailto:hello@writopedia.com">hello@writopedia.com</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
