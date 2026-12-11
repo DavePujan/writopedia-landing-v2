@@ -1797,6 +1797,23 @@ img {
   .btn-meet {
     width: 100%;
   }
+  .client-card,
+  .process-card--glass,
+  .stat-card,
+  .testimonial-featured,
+  .testimonial-card,
+  .contact-card,
+  .contact-intro,
+  .site-footer {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(14, 14, 18, 0.76);
+  }
+  .case-frost {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(0, 0, 0, 0.25);
+  }
   .footer-top,
   .footer-bottom {
     flex-direction: column;

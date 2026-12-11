@@ -112,6 +112,9 @@ export class WritopediaScene {
   private scrollProgress = 0;
   private targetMouse = new THREE.Vector2(0.5, 0.5);
   private smoothMouse = new THREE.Vector2(0.5, 0.5);
+  private lastWidth = 0;
+  private lastHeight = 0;
+  private wasAllHidden = false;
   private isDisposed = false;
 
   constructor(canvas: HTMLCanvasElement) {
@@ -119,10 +122,13 @@ export class WritopediaScene {
 
     this.renderer = new THREE.WebGLRenderer({
       canvas: this.canvas,
-      antialias: true,
+      antialias: false,
       powerPreference: 'high-performance',
     });
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    const isMobile = window.innerWidth < 768;
+    this.renderer.setPixelRatio(
+      isMobile ? Math.min(window.devicePixelRatio, 1.25) : Math.min(window.devicePixelRatio, 2)
+    );
     this.renderer.setSize(window.innerWidth, window.innerHeight);
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.0;
@@ -339,7 +345,17 @@ export class WritopediaScene {
       this.post.compositePass.uniforms.uTime.value = elapsed;
 
       this.applyScrollState(this.scrollProgress);
-      this.post.composer.render();
+
+      const anyVisible =
+        this.bgPlane.visible ||
+        Boolean(this.twisterHero?.visible) ||
+        Boolean(this.silkWave?.visible) ||
+        Boolean(this.twisterVortex?.visible);
+
+      if (anyVisible || !this.wasAllHidden) {
+        this.post.composer.render();
+      }
+      this.wasAllHidden = !anyVisible;
 
       this.rafId = requestAnimationFrame(tick);
     };
@@ -481,11 +497,26 @@ export class WritopediaScene {
   private handleResize = () => {
     const w = window.innerWidth;
     const h = Math.max(1, window.innerHeight);
+    const isMobile = w < 768;
+
+    // Ignore mobile browser toolbar collapse/expand height jitter during touch scrolling
+    if (isMobile && w === this.lastWidth && Math.abs(h - this.lastHeight) < 160) {
+      return;
+    }
+    this.lastWidth = w;
+    this.lastHeight = h;
+
     this.camera.aspect = w / h;
-    this.camera.zoom = w < 768 ? 0.7 : 1.0;
+    this.camera.zoom = isMobile ? 0.7 : 1.0;
     this.camera.updateProjectionMatrix();
+    this.renderer.setPixelRatio(
+      isMobile ? Math.min(window.devicePixelRatio, 1.25) : Math.min(window.devicePixelRatio, 2)
+    );
     this.renderer.setSize(w, h);
     this.post.resize(w, h);
+    if (this.post.compositePass.uniforms.uSampleLimit) {
+      this.post.compositePass.uniforms.uSampleLimit.value = isMobile ? 12 : 32;
+    }
   };
 
   dispose(): void {

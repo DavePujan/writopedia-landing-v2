@@ -267,7 +267,14 @@ async function bootstrap() {
     updateScroll(lenis ? lenis.scroll : window.scrollY);
   });
 
+  let lastWinW = window.innerWidth;
+  let lastWinH = window.innerHeight;
   window.addEventListener('resize', () => {
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    if (w < 768 && w === lastWinW && Math.abs(h - lastWinH) < 160) return;
+    lastWinW = w;
+    lastWinH = h;
     refreshLandmarks();
     updateScroll(lenis ? lenis.scroll : window.scrollY);
   });

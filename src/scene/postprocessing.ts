@@ -16,6 +16,7 @@ const RadialBlurCompositeShader = {
     uMouse: { value: new THREE.Vector2(0.5, 0.5) },
     uAspect: { value: 16 / 9 },
     uHeroFactor: { value: 1.0 },
+    uSampleLimit: { value: 32 },
     uRadius: { value: 0.14 },
     uBlurStrength: { value: 0.045 },
     uTime: { value: 0 },
@@ -35,6 +36,7 @@ const RadialBlurCompositeShader = {
     uniform vec2 uMouse;
     uniform float uAspect;
     uniform float uHeroFactor;
+    uniform float uSampleLimit;
     uniform float uRadius;
     uniform float uBlurStrength;
     uniform float uTime;
@@ -69,8 +71,10 @@ const RadialBlurCompositeShader = {
         const float GOLDEN_ANGLE = 2.39996323;
         float maxRadius = min(maxCap, activeStrength * (dist - activeRadius));
         float sigma = max(maxRadius * 0.48, 0.0001);
-        for (int i = 0; i < SAMPLES; i++) {
-          float t = (float(i) + 0.5) / float(SAMPLES);
+        float sampleCount = max(1.0, uSampleLimit);
+        for (int i = 0; i < 32; i++) {
+          if (i >= int(sampleCount)) break;
+          float t = (float(i) + 0.5) / sampleCount;
           float r = sqrt(t) * maxRadius;
           float angle = float(i) * GOLDEN_ANGLE;
           vec2 offset = vec2(cos(angle) / uAspect, sin(angle)) * r;
